@@ -10,5 +10,5 @@ Builds via a jenkinsfile.
 The image includes the Flutter SDK (Linux host test artifacts only — no Android/iOS toolchains) so `flutter test` can run in CI. The version is pinned via the `FLUTTER_VERSION` build arg in the Dockerfile; keep it in sync with the app's Flutter version. Override at build time with:
 
 ```sh
-docker build --build-arg FLUTTER_VERSION=3.47.7 .
+docker build --build-arg FLUTTER_VERSION=3.50.4 .
 ```

@@ -28,7 +28,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Flutter SDK for `flutter test` — keep in sync with the app's local Flutter version
-ARG FLUTTER_VERSION=3.47.7
+ARG FLUTTER_VERSION=3.50.4
 ENV FLUTTER_ROOT=/usr/local/flutter
 ENV PATH="$PATH:/usr/local/flutter/bin"
 
